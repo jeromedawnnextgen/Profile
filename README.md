@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Jerome Dawn (NextGen PowerApps)
+[# 👋 Hi, I'm Jerome Dawn (NextGen PowerApps)
 
 Welcome to my GitHub profile!  
 I'm a **Senior Power Platform Developer** and founder of **NextGen PowerApps**—a training and consulting company dedicated to empowering businesses and individuals with Microsoft’s Power Platform.
@@ -51,6 +51,14 @@ NextGen PowerApps is my initiative to:
 
 ---
 
+## 🌐 Explore My Content
+- 📺 [YouTube Channel – NextGen PowerApps](https://youtube.com/yourchannel)  
+- ✍️ [Blog – NextGen PowerApps]([https://yourblog.com](https://medium.com/@jeromedawn))  
+
+Stay tuned for tutorials, walkthroughs, and case studies on building end-to-end Power Platform solutions!
+
+---
+
 ## 📫 Connect With Me
 - 🌐 [LinkedIn](https://linkedin.com/in/jeromedawn)  
 - 🐦 [Twitter/X](https://twitter.com/) *(coming soon)*  
@@ -59,3 +67,4 @@ NextGen PowerApps is my initiative to:
 ---
 
 ⚡ *“Empowering people with low-code solutions to do more with less.”*
+](https://medium.com/@jeromedawn)
