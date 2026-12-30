@@ -1,70 +1,54 @@
-[# 👋 Hi, I'm Jerome Dawn (NextGen PowerApps)
+# 👋 Hi, I'm Jerome Dawn
 
-Welcome to my GitHub profile!  
-I'm a **Senior Power Platform Developer** and founder of **NextGen PowerApps**—a training and consulting company dedicated to empowering businesses and individuals with Microsoft’s Power Platform.
+Senior Power Platform Developer and founder of **NextGen PowerApps**, a training and consulting company helping businesses and individuals get the most out of Microsoft Power Platform.
 
----
+## 🚀 About me
+- 💼 Senior Power Platform developer with 6+ years delivering enterprise solutions across Canvas Apps, Model-Driven Apps, Power Pages, Power Automate, Power BI and SharePoint
+- 🔧 Build backend integrations with Dataverse, C#, REST APIs, Azure Functions and custom connectors
+- 🎯 Help small and medium-sized businesses modernize their processes and replace costly legacy systems
+- 🎓 Create training content (blogs, YouTube tutorials, demos and hands-on labs) for power users, citizen developers and pro developers
 
-## 🚀 About Me
-- 💼 **Senior Power Platform Developer** with experience across Canvas Apps, Model-Driven Apps, Power Pages, Power Automate, Power BI, and SharePoint.
-- 🔧 Skilled in backend integrations using Dataverse, C#, REST APIs, Azure Functions, and custom connectors.
-- 🎯 Helping **small & medium-sized businesses** modernize their processes and eliminate costly legacy systems.
-- 🎓 Building **training content**—blogs, YouTube tutorials, demos, and hands-on labs—for power users, citizen developers, and pro developers.
-- 🏆 Aspiring **Microsoft MVP** and passionate about community building.
-
----
-
-## 🛠️ Skills & Expertise
+## 🛠️ Skills & expertise
 
 ### Power Platform & M365
-- Canvas Apps, Model-Driven Apps, Power Pages  
-- Power Automate (flows, approvals, integrations)  
-- Power BI (dashboards, DAX, PowerQuery)  
-- SharePoint Online (lists, libraries, document management)  
+- Canvas Apps, Model-Driven Apps, Power Pages
+- Power Automate (flows, approvals, integrations)
+- Power BI (dashboards, DAX, Power Query)
+- SharePoint Online (lists, libraries, document management)
 
-### Backend & Integration
-- Dataverse table design & security models  
-- C#, ASP.NET, REST APIs, JSON  
-- Azure Functions, Logic Apps, Service Bus  
-- Custom connectors & external system integrations  
+### Backend & integration
+- Dataverse table design and security models
+- C#, ASP.NET, REST APIs, JSON
+- Azure Functions, Logic Apps, Service Bus
+- Custom connectors and external system integration
 
-### Data & Analytics
-- SQL Server, Oracle 12c  
-- KPI dashboards, reporting automation  
-- Data transformation and governance  
+### Data & analytics
+- SQL Server, Oracle 12c
+- KPI dashboards and reporting automation
+- Data transformation and governance
 
-### DevOps & SDLC
-- Azure DevOps (CI/CD pipelines, ALM)  
-- Git branching/merging strategies  
-- Agile methodologies & team collaboration  
-
----
+### DevOps & delivery
+- Azure DevOps (CI/CD pipelines, ALM)
+- Git branching and merging strategies
+- Agile methods and team collaboration
 
 ## 📚 NextGen PowerApps
 NextGen PowerApps is my initiative to:
-- 📺 Publish **YouTube tutorials** & demo apps  
-- ✍️ Write **blogs** and technical deep-dives on Power Platform  
-- 🎓 Offer **training programs** for teams & individuals  
-- 🛠️ Build **custom Power Platform solutions** for SMBs  
+- 📺 Publish YouTube tutorials and demo apps
+- ✍️ Write blogs and technical deep dives on Power Platform
+- 🎓 Offer training programs for teams and individuals
+- 🛠️ Build custom Power Platform solutions for SMBs
 
-> Our mission: *Make enterprise-grade automation accessible for everyone.*
+> Mission: *Make enterprise-grade automation accessible to everyone.*
 
----
+## 🌐 Explore my content
+- ✍️ [Medium](https://medium.com/@jeromedawn)
+- 🌐 [Portfolio](https://gray-dune-08d0f8d0f.8.azurestaticapps.net)
 
-## 🌐 Explore My Content
-- 📺 [YouTube Channel – NextGen PowerApps](https://youtube.com/yourchannel)  
-- ✍️ [Blog – NextGen PowerApps]([https://yourblog.com](https://medium.com/@jeromedawn))  
-
-Stay tuned for tutorials, walkthroughs, and case studies on building end-to-end Power Platform solutions!
-
----
-
-## 📫 Connect With Me
-- 🌐 [LinkedIn](https://linkedin.com/in/jeromedawn)  
-- 🐦 [Twitter/X](https://twitter.com/) *(coming soon)*  
-- 📧 Email: jeromedawnnextgen@gmail.com  
+## 📫 Connect with me
+- 💼 [LinkedIn](https://linkedin.com/in/jeromedawn)
+- 📧 jeromedawnnextgen@gmail.com
 
 ---
 
-⚡ *“Empowering people with low-code solutions to do more with less.”*
-](https://medium.com/@jeromedawn)
+⚡ *"Empowering people with low-code solutions to do more with less."*
