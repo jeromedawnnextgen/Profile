@@ -47,7 +47,7 @@ NextGen PowerApps is my initiative to:
 
 ## 📫 Connect with me
 - 💼 [LinkedIn](https://linkedin.com/in/jeromedawn)
-- 📧 jeromedawnnextgen@gmail.com
+- 📧 jeromedawn@nextgenpowerapps.onmicrosoft.com
 
 ---
 
